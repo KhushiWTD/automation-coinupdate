@@ -1,0 +1,1022 @@
+2025-12-30 12:36:34 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 12:36:41 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 12:36:41 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 12:36:41 [main] : [INFO] ========== STARTING FOOTER CONTENT TEST ==========
+2025-12-30 12:36:43 [main] : [INFO] Scrolling until footer anchor text 'Wer wir sind' is visible
+2025-12-30 12:36:43 [main] : [INFO] 'Wer wir sind' is visible. Footer is now in view
+2025-12-30 12:36:43 [main] : [INFO] Checking footer logo
+2025-12-30 12:36:43 [main] : [INFO] Footer logo is displayed
+2025-12-30 12:36:43 [main] : [INFO] Printing footer menu titles
+2025-12-30 12:36:43 [main] : [INFO] Menu Title: Wer wir sind
+2025-12-30 12:36:43 [main] : [INFO] Menu Title: Verbinden
+2025-12-30 12:36:43 [main] : [INFO] Menu Title: Kleingedrucktes
+2025-12-30 12:36:43 [main] : [INFO] Menu Title: Sonstiges
+2025-12-30 12:36:43 [main] : [INFO] Checking social section title
+2025-12-30 12:36:44 [main] : [INFO] Social Title: Vernetzen Sie sich mit uns
+2025-12-30 12:36:44 [main] : [INFO] Checking social icons
+2025-12-30 12:36:44 [main] : [INFO] Total social icons found: 3
+2025-12-30 12:36:44 [main] : [INFO] Checking copyright text
+2025-12-30 12:36:45 [main] : [INFO] © 2025 Coin Update LTD, Alle Rechte vorbehalten
+2025-12-30 12:36:45 [main] : [INFO] Footer content printed successfully
+2025-12-30 12:36:45 [main] : [INFO] ========== FOOTER CONTENT TEST COMPLETED ==========
+2025-12-30 12:36:45 [main] : [INFO] 
+2025-12-30 12:36:45 [main] : [INFO] Shutting down browser...
+2025-12-30 12:36:45 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:03:29 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:03:34 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:34 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:34 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:03:34 [main] : [INFO] Page loaded in 175 mills
+2025-12-30 15:03:34 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:03:35 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:35 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:35 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:03:35 [main] : [INFO] Page loaded in 110 mills
+2025-12-30 15:03:35 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:03:36 [main] : [INFO] Header Text One displayed: Immer einen Schritt voraus
+2025-12-30 15:03:36 [main] : [INFO] Header Text Two displayed: Krypto-News & Vergleiche 2025
+2025-12-30 15:03:37 [main] : [INFO] Header Text Three displayed: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-30 15:03:39 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:39 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:39 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:03:39 [main] : [INFO] Page loaded in 89 mills
+2025-12-30 15:03:39 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:03:39 [main] : [INFO] Total widgets found: 4
+2025-12-30 15:03:39 [main] : [INFO] Total widget images found: 4
+2025-12-30 15:03:39 [main] : [INFO] Total widget texts found: 4
+2025-12-30 15:03:39 [main] : [INFO] Widget index: 0
+2025-12-30 15:03:39 [main] : [INFO] Displayed: true
+2025-12-30 15:03:39 [main] : [INFO] Clickable: true
+2025-12-30 15:03:39 [main] : [INFO] Widget index: 1
+2025-12-30 15:03:39 [main] : [INFO] Displayed: true
+2025-12-30 15:03:39 [main] : [INFO] Clickable: true
+2025-12-30 15:03:39 [main] : [INFO] Widget index: 2
+2025-12-30 15:03:39 [main] : [INFO] Displayed: true
+2025-12-30 15:03:39 [main] : [INFO] Clickable: true
+2025-12-30 15:03:39 [main] : [INFO] Widget index: 3
+2025-12-30 15:03:39 [main] : [INFO] Displayed: true
+2025-12-30 15:03:39 [main] : [INFO] Clickable: true
+2025-12-30 15:03:41 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:41 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:41 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:03:41 [main] : [INFO] Page loaded in 107 mills
+2025-12-30 15:03:41 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:03:41 [main] : [INFO] Featured media text displayed: Vorgestellt in deutschen Top-Medien und Finanz-Portalen.
+2025-12-30 15:03:43 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:43 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:03:43 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:03:43 [main] : [INFO] Page loaded in 121 mills
+2025-12-30 15:03:43 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:03:43 [main] : [INFO] Total featured images found: 3
+2025-12-30 15:03:43 [main] : [INFO] Image index: 0
+2025-12-30 15:03:43 [main] : [INFO] Displayed: true
+2025-12-30 15:03:43 [main] : [INFO] Clickable: true
+2025-12-30 15:03:43 [main] : [INFO] Image index: 1
+2025-12-30 15:03:43 [main] : [INFO] Displayed: true
+2025-12-30 15:03:43 [main] : [INFO] Clickable: true
+2025-12-30 15:03:43 [main] : [INFO] Image index: 2
+2025-12-30 15:03:43 [main] : [INFO] Displayed: true
+2025-12-30 15:03:43 [main] : [INFO] Clickable: true
+2025-12-30 15:03:45 [main] : [INFO] 
+2025-12-30 15:03:45 [main] : [INFO] Shutting down browser...
+2025-12-30 15:03:45 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:06:15 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:06:22 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:22 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:22 [main] : [INFO] ========== STARTING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:06:22 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:06:22 [main] : [INFO] Page loaded in 200 mills
+2025-12-30 15:06:22 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:06:24 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:24 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:24 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:06:24 [main] : [INFO] Page loaded in 107 mills
+2025-12-30 15:06:24 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:06:24 [main] : [INFO] Header Text One displayed: Immer einen Schritt voraus
+2025-12-30 15:06:25 [main] : [INFO] Header Text Two displayed: Krypto-News & Vergleiche 2025
+2025-12-30 15:06:25 [main] : [INFO] Header Text Three displayed: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-30 15:06:26 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:26 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:26 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:06:26 [main] : [INFO] Page loaded in 89 mills
+2025-12-30 15:06:26 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:06:26 [main] : [INFO] Total widgets found: 4
+2025-12-30 15:06:26 [main] : [INFO] Total widget images found: 4
+2025-12-30 15:06:26 [main] : [INFO] Total widget texts found: 4
+2025-12-30 15:06:26 [main] : [INFO] Widget index: 0
+2025-12-30 15:06:26 [main] : [INFO] Displayed: true
+2025-12-30 15:06:26 [main] : [INFO] Clickable: true
+2025-12-30 15:06:26 [main] : [INFO] Widget index: 1
+2025-12-30 15:06:26 [main] : [INFO] Displayed: true
+2025-12-30 15:06:26 [main] : [INFO] Clickable: true
+2025-12-30 15:06:26 [main] : [INFO] Widget index: 2
+2025-12-30 15:06:26 [main] : [INFO] Displayed: true
+2025-12-30 15:06:26 [main] : [INFO] Clickable: true
+2025-12-30 15:06:26 [main] : [INFO] Widget index: 3
+2025-12-30 15:06:26 [main] : [INFO] Displayed: true
+2025-12-30 15:06:26 [main] : [INFO] Clickable: true
+2025-12-30 15:06:28 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:28 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:28 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:06:28 [main] : [INFO] Page loaded in 92 mills
+2025-12-30 15:06:28 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:06:28 [main] : [INFO] Featured media text displayed: Vorgestellt in deutschen Top-Medien und Finanz-Portalen.
+2025-12-30 15:06:29 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:29 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:06:29 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:06:30 [main] : [INFO] Page loaded in 118 mills
+2025-12-30 15:06:30 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:06:30 [main] : [INFO] Total featured images found: 3
+2025-12-30 15:06:30 [main] : [INFO] Image index: 0
+2025-12-30 15:06:30 [main] : [INFO] Displayed: true
+2025-12-30 15:06:30 [main] : [INFO] Clickable: true
+2025-12-30 15:06:30 [main] : [INFO] Image index: 1
+2025-12-30 15:06:30 [main] : [INFO] Displayed: true
+2025-12-30 15:06:30 [main] : [INFO] Clickable: true
+2025-12-30 15:06:30 [main] : [INFO] Image index: 2
+2025-12-30 15:06:30 [main] : [INFO] Displayed: true
+2025-12-30 15:06:30 [main] : [INFO] Clickable: true
+2025-12-30 15:06:30 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:06:30 [main] : [INFO] 
+2025-12-30 15:06:30 [main] : [INFO] Shutting down browser...
+2025-12-30 15:06:30 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:50:11 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:50:16 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:16 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:16 [main] : [INFO] ========== STARTING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:50:16 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:50:16 [main] : [INFO] Page loaded in 211 mills
+2025-12-30 15:50:16 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:50:18 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:18 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:18 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:50:18 [main] : [INFO] Page loaded in 150 mills
+2025-12-30 15:50:18 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:50:18 [main] : [INFO] Header Text One displayed: Immer einen Schritt voraus
+2025-12-30 15:50:19 [main] : [INFO] Header Text Two displayed: Krypto-News & Vergleiche 2025
+2025-12-30 15:50:19 [main] : [INFO] Header Text Three displayed: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-30 15:50:20 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:20 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:20 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:50:21 [main] : [INFO] Page loaded in 90 mills
+2025-12-30 15:50:21 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:50:21 [main] : [INFO] Total widgets found: 4
+2025-12-30 15:50:21 [main] : [INFO] Total widget images found: 4
+2025-12-30 15:50:21 [main] : [INFO] Total widget texts found: 4
+2025-12-30 15:50:21 [main] : [INFO] Widget index: 0
+2025-12-30 15:50:21 [main] : [INFO] Displayed: true
+2025-12-30 15:50:21 [main] : [INFO] Clickable: true
+2025-12-30 15:50:21 [main] : [INFO] Widget index: 1
+2025-12-30 15:50:21 [main] : [INFO] Displayed: true
+2025-12-30 15:50:21 [main] : [INFO] Clickable: true
+2025-12-30 15:50:21 [main] : [INFO] Widget index: 2
+2025-12-30 15:50:21 [main] : [INFO] Displayed: true
+2025-12-30 15:50:21 [main] : [INFO] Clickable: true
+2025-12-30 15:50:21 [main] : [INFO] Widget index: 3
+2025-12-30 15:50:21 [main] : [INFO] Displayed: true
+2025-12-30 15:50:21 [main] : [INFO] Clickable: true
+2025-12-30 15:50:22 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:22 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:22 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:50:22 [main] : [INFO] Page loaded in 88 mills
+2025-12-30 15:50:22 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:50:22 [main] : [INFO] Featured media text displayed: Vorgestellt in deutschen Top-Medien und Finanz-Portalen.
+2025-12-30 15:50:24 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:24 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:24 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:50:24 [main] : [INFO] Page loaded in 128 mills
+2025-12-30 15:50:24 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:50:24 [main] : [INFO] Total featured images found: 3
+2025-12-30 15:50:24 [main] : [INFO] Image index: 0
+2025-12-30 15:50:24 [main] : [INFO] Displayed: true
+2025-12-30 15:50:24 [main] : [INFO] Clickable: true
+2025-12-30 15:50:24 [main] : [INFO] Image index: 1
+2025-12-30 15:50:24 [main] : [INFO] Displayed: true
+2025-12-30 15:50:24 [main] : [INFO] Clickable: true
+2025-12-30 15:50:24 [main] : [INFO] Image index: 2
+2025-12-30 15:50:24 [main] : [INFO] Displayed: true
+2025-12-30 15:50:24 [main] : [INFO] Clickable: true
+2025-12-30 15:50:26 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:26 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:50:26 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:50:26 [main] : [INFO] Page loaded in 108 mills
+2025-12-30 15:50:26 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:50:26 [main] : [INFO] Verifying social section title...
+2025-12-30 15:50:26 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 15:50:26 [main] : [INFO] Verifying social cards...
+2025-12-30 15:50:26 [main] : [INFO] Total social cards found: 3
+2025-12-30 15:50:26 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:50:27 [main] : [INFO] 
+2025-12-30 15:50:27 [main] : [INFO] Shutting down browser...
+2025-12-30 15:50:27 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:52:09 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:52:13 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:13 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:13 [main] : [INFO] ========== STARTING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:52:13 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:52:13 [main] : [INFO] Page loaded in 178 mills
+2025-12-30 15:52:13 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:52:15 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:15 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:15 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:52:15 [main] : [INFO] Page loaded in 142 mills
+2025-12-30 15:52:15 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:52:16 [main] : [INFO] Header Text One displayed: Immer einen Schritt voraus
+2025-12-30 15:52:16 [main] : [INFO] Header Text Two displayed: Krypto-News & Vergleiche 2025
+2025-12-30 15:52:16 [main] : [INFO] Header Text Three displayed: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-30 15:52:18 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:18 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:18 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:52:18 [main] : [INFO] Page loaded in 105 mills
+2025-12-30 15:52:18 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:52:18 [main] : [INFO] Total widgets found: 4
+2025-12-30 15:52:18 [main] : [INFO] Total widget images found: 4
+2025-12-30 15:52:18 [main] : [INFO] Total widget texts found: 4
+2025-12-30 15:52:18 [main] : [INFO] Widget index: 0
+2025-12-30 15:52:18 [main] : [INFO] Displayed: true
+2025-12-30 15:52:18 [main] : [INFO] Clickable: true
+2025-12-30 15:52:18 [main] : [INFO] Widget index: 1
+2025-12-30 15:52:18 [main] : [INFO] Displayed: true
+2025-12-30 15:52:18 [main] : [INFO] Clickable: true
+2025-12-30 15:52:18 [main] : [INFO] Widget index: 2
+2025-12-30 15:52:18 [main] : [INFO] Displayed: true
+2025-12-30 15:52:18 [main] : [INFO] Clickable: true
+2025-12-30 15:52:18 [main] : [INFO] Widget index: 3
+2025-12-30 15:52:18 [main] : [INFO] Displayed: true
+2025-12-30 15:52:18 [main] : [INFO] Clickable: true
+2025-12-30 15:52:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:19 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:52:20 [main] : [INFO] Page loaded in 91 mills
+2025-12-30 15:52:20 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:52:20 [main] : [INFO] Featured media text displayed: Vorgestellt in deutschen Top-Medien und Finanz-Portalen.
+2025-12-30 15:52:21 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:21 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:21 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:52:21 [main] : [INFO] Page loaded in 107 mills
+2025-12-30 15:52:21 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:52:21 [main] : [INFO] Total featured images found: 3
+2025-12-30 15:52:21 [main] : [INFO] Image index: 0
+2025-12-30 15:52:21 [main] : [INFO] Displayed: true
+2025-12-30 15:52:21 [main] : [INFO] Clickable: true
+2025-12-30 15:52:21 [main] : [INFO] Image index: 1
+2025-12-30 15:52:21 [main] : [INFO] Displayed: true
+2025-12-30 15:52:21 [main] : [INFO] Clickable: true
+2025-12-30 15:52:21 [main] : [INFO] Image index: 2
+2025-12-30 15:52:21 [main] : [INFO] Displayed: true
+2025-12-30 15:52:21 [main] : [INFO] Clickable: true
+2025-12-30 15:52:23 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:23 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:52:23 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:52:23 [main] : [INFO] Page loaded in 87 mills
+2025-12-30 15:52:23 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:52:23 [main] : [INFO] 
+2025-12-30 15:52:23 [main] : [INFO] Shutting down browser...
+2025-12-30 15:52:23 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:53:45 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:53:49 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:49 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:49 [main] : [INFO] ========== STARTING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:53:49 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:53:49 [main] : [INFO] Page loaded in 240 mills
+2025-12-30 15:53:49 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:53:51 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:51 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:51 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:53:51 [main] : [INFO] Page loaded in 106 mills
+2025-12-30 15:53:51 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:53:51 [main] : [INFO] Header Text One displayed: Immer einen Schritt voraus
+2025-12-30 15:53:52 [main] : [INFO] Header Text Two displayed: Krypto-News & Vergleiche 2025
+2025-12-30 15:53:52 [main] : [INFO] Header Text Three displayed: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-30 15:53:53 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:53 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:53 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:53:53 [main] : [INFO] Page loaded in 101 mills
+2025-12-30 15:53:53 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:53:53 [main] : [INFO] Total widgets found: 4
+2025-12-30 15:53:53 [main] : [INFO] Total widget images found: 4
+2025-12-30 15:53:53 [main] : [INFO] Total widget texts found: 4
+2025-12-30 15:53:53 [main] : [INFO] Widget index: 0
+2025-12-30 15:53:53 [main] : [INFO] Displayed: true
+2025-12-30 15:53:54 [main] : [INFO] Clickable: true
+2025-12-30 15:53:54 [main] : [INFO] Widget index: 1
+2025-12-30 15:53:54 [main] : [INFO] Displayed: true
+2025-12-30 15:53:54 [main] : [INFO] Clickable: true
+2025-12-30 15:53:54 [main] : [INFO] Widget index: 2
+2025-12-30 15:53:54 [main] : [INFO] Displayed: true
+2025-12-30 15:53:54 [main] : [INFO] Clickable: true
+2025-12-30 15:53:54 [main] : [INFO] Widget index: 3
+2025-12-30 15:53:54 [main] : [INFO] Displayed: true
+2025-12-30 15:53:54 [main] : [INFO] Clickable: true
+2025-12-30 15:53:55 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:55 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:55 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:53:55 [main] : [INFO] Page loaded in 91 mills
+2025-12-30 15:53:55 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:53:56 [main] : [INFO] Featured media text displayed: Vorgestellt in deutschen Top-Medien und Finanz-Portalen.
+2025-12-30 15:53:57 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:57 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:57 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:53:57 [main] : [INFO] Page loaded in 83 mills
+2025-12-30 15:53:57 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:53:57 [main] : [INFO] Total featured images found: 3
+2025-12-30 15:53:57 [main] : [INFO] Image index: 0
+2025-12-30 15:53:57 [main] : [INFO] Displayed: true
+2025-12-30 15:53:57 [main] : [INFO] Clickable: true
+2025-12-30 15:53:57 [main] : [INFO] Image index: 1
+2025-12-30 15:53:57 [main] : [INFO] Displayed: true
+2025-12-30 15:53:57 [main] : [INFO] Clickable: true
+2025-12-30 15:53:57 [main] : [INFO] Image index: 2
+2025-12-30 15:53:57 [main] : [INFO] Displayed: true
+2025-12-30 15:53:57 [main] : [INFO] Clickable: true
+2025-12-30 15:53:59 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:59 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:53:59 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:53:59 [main] : [INFO] Page loaded in 101 mills
+2025-12-30 15:53:59 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:53:59 [main] : [INFO] Verifying social section title...
+2025-12-30 15:53:59 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 15:53:59 [main] : [INFO] Verifying social cards...
+2025-12-30 15:53:59 [main] : [INFO] Total social cards found: 3
+2025-12-30 15:53:59 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:54:00 [main] : [INFO] 
+2025-12-30 15:54:00 [main] : [INFO] Shutting down browser...
+2025-12-30 15:54:00 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:54:06 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:54:09 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:09 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:10 [main] : [INFO] ========== STARTING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:54:10 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:54:10 [main] : [INFO] Page loaded in 164 mills
+2025-12-30 15:54:10 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:54:11 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:11 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:12 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:54:12 [main] : [INFO] Page loaded in 107 mills
+2025-12-30 15:54:12 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:54:12 [main] : [INFO] Header Text One displayed: Immer einen Schritt voraus
+2025-12-30 15:54:12 [main] : [INFO] Header Text Two displayed: Krypto-News & Vergleiche 2025
+2025-12-30 15:54:13 [main] : [INFO] Header Text Three displayed: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-30 15:54:14 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:14 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:14 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:54:14 [main] : [INFO] Page loaded in 129 mills
+2025-12-30 15:54:14 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:54:14 [main] : [INFO] Total widgets found: 4
+2025-12-30 15:54:14 [main] : [INFO] Total widget images found: 4
+2025-12-30 15:54:14 [main] : [INFO] Total widget texts found: 4
+2025-12-30 15:54:14 [main] : [INFO] Widget index: 0
+2025-12-30 15:54:14 [main] : [INFO] Displayed: true
+2025-12-30 15:54:14 [main] : [INFO] Clickable: true
+2025-12-30 15:54:14 [main] : [INFO] Widget index: 1
+2025-12-30 15:54:14 [main] : [INFO] Displayed: true
+2025-12-30 15:54:14 [main] : [INFO] Clickable: true
+2025-12-30 15:54:14 [main] : [INFO] Widget index: 2
+2025-12-30 15:54:14 [main] : [INFO] Displayed: true
+2025-12-30 15:54:14 [main] : [INFO] Clickable: true
+2025-12-30 15:54:14 [main] : [INFO] Widget index: 3
+2025-12-30 15:54:14 [main] : [INFO] Displayed: true
+2025-12-30 15:54:14 [main] : [INFO] Clickable: true
+2025-12-30 15:54:15 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:15 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:15 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:54:16 [main] : [INFO] Page loaded in 115 mills
+2025-12-30 15:54:16 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:54:16 [main] : [INFO] Featured media text displayed: Vorgestellt in deutschen Top-Medien und Finanz-Portalen.
+2025-12-30 15:54:17 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:17 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:17 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:54:17 [main] : [INFO] Page loaded in 84 mills
+2025-12-30 15:54:17 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:54:17 [main] : [INFO] Total featured images found: 3
+2025-12-30 15:54:17 [main] : [INFO] Image index: 0
+2025-12-30 15:54:17 [main] : [INFO] Displayed: true
+2025-12-30 15:54:17 [main] : [INFO] Clickable: true
+2025-12-30 15:54:17 [main] : [INFO] Image index: 1
+2025-12-30 15:54:17 [main] : [INFO] Displayed: true
+2025-12-30 15:54:17 [main] : [INFO] Clickable: true
+2025-12-30 15:54:17 [main] : [INFO] Image index: 2
+2025-12-30 15:54:17 [main] : [INFO] Displayed: true
+2025-12-30 15:54:18 [main] : [INFO] Clickable: true
+2025-12-30 15:54:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:19 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:54:19 [main] : [INFO] Page loaded in 107 mills
+2025-12-30 15:54:19 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:54:19 [main] : [INFO] Verifying social section title...
+2025-12-30 15:54:19 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 15:54:19 [main] : [INFO] Verifying social cards...
+2025-12-30 15:54:19 [main] : [INFO] Total social cards found: 3
+2025-12-30 15:54:19 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:54:20 [main] : [INFO] 
+2025-12-30 15:54:20 [main] : [INFO] Shutting down browser...
+2025-12-30 15:54:20 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:54:54 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:54:58 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:58 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:54:59 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:54:59 [main] : [INFO] Page loaded in 487 mills
+2025-12-30 15:54:59 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:55:01 [main] : [INFO] Verifying social section title...
+2025-12-30 15:55:02 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 15:55:02 [main] : [INFO] Verifying social cards...
+2025-12-30 15:55:02 [main] : [INFO] Total social cards found: 3
+2025-12-30 15:55:02 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:55:02 [main] : [INFO] 
+2025-12-30 15:55:02 [main] : [INFO] Shutting down browser...
+2025-12-30 15:55:02 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:55:31 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:55:36 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:55:36 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:55:36 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:55:37 [main] : [INFO] Page loaded in 780 mills
+2025-12-30 15:55:37 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:55:39 [main] : [INFO] Verifying social section title...
+2025-12-30 15:55:40 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 15:55:40 [main] : [INFO] Verifying social cards...
+2025-12-30 15:55:40 [main] : [INFO] Total social cards found: 3
+2025-12-30 15:55:40 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:55:40 [main] : [INFO] 
+2025-12-30 15:55:40 [main] : [INFO] Shutting down browser...
+2025-12-30 15:55:40 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:55:54 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:56:00 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:56:00 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:56:00 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:56:00 [main] : [INFO] Page loaded in 126 mills
+2025-12-30 15:56:00 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:56:02 [main] : [INFO] Verifying social section title...
+2025-12-30 15:56:03 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 15:56:03 [main] : [INFO] Verifying social cards...
+2025-12-30 15:56:03 [main] : [INFO] Total social cards found: 3
+2025-12-30 15:56:03 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:56:03 [main] : [INFO] 
+2025-12-30 15:56:03 [main] : [INFO] Shutting down browser...
+2025-12-30 15:56:03 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 15:56:16 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 15:56:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:56:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 15:56:20 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 15:56:20 [main] : [INFO] Page loaded in 185 mills
+2025-12-30 15:56:20 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 15:56:22 [main] : [INFO] Verifying social section title...
+2025-12-30 15:56:22 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 15:56:22 [main] : [INFO] Verifying social cards...
+2025-12-30 15:56:22 [main] : [INFO] Total social cards found: 3
+2025-12-30 15:56:22 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 15:56:22 [main] : [INFO] 
+2025-12-30 15:56:22 [main] : [INFO] Shutting down browser...
+2025-12-30 15:56:22 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 16:44:21 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 16:44:25 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 16:44:25 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 16:44:25 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 16:44:25 [main] : [INFO] Page loaded in 195 mills
+2025-12-30 16:44:25 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 16:44:27 [main] : [INFO] Verifying Statistics Section...
+2025-12-30 16:44:27 [main] : [INFO] Verifying social section title...
+2025-12-30 16:44:28 [main] : [INFO] Stats title text: Coin Update in Zahlen
+2025-12-30 16:44:28 [main] : [INFO] Total stats cards found: 3
+2025-12-30 16:44:28 [main] : [INFO] Card 1 → Number: +
+250 | Text: Bewertungen
+2025-12-30 16:44:28 [main] : [INFO] Card 2 → Number: +
+120 | Text: Kryptowährungen
+2025-12-30 16:44:28 [main] : [INFO] Card 3 → Number: +
+1
+M | Text: Benutzer weltweit
+2025-12-30 16:44:28 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 16:44:28 [main] : [INFO] 
+2025-12-30 16:44:28 [main] : [INFO] Shutting down browser...
+2025-12-30 16:44:28 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 16:47:07 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 16:47:11 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 16:47:11 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 16:47:11 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 16:47:12 [main] : [INFO] Page loaded in 255 mills
+2025-12-30 16:47:12 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 16:47:14 [main] : [INFO] Verifying Statistics Section...
+2025-12-30 16:47:14 [main] : [INFO] Verifying social section title...
+2025-12-30 16:47:14 [main] : [INFO] Stats title text: Coin Update in Zahlen
+2025-12-30 16:47:14 [main] : [INFO] Total stats cards found: 3
+2025-12-30 16:47:14 [main] : [INFO] Card 1 → Number: +
+250 | Text: Bewertungen
+2025-12-30 16:47:14 [main] : [INFO] Card 2 → Number: +
+120 | Text: Kryptowährungen
+2025-12-30 16:47:14 [main] : [INFO] Card 3 → Number: +
+1
+M | Text: Benutzer weltweit
+2025-12-30 16:47:14 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 16:47:14 [main] : [INFO] 
+2025-12-30 16:47:14 [main] : [INFO] Shutting down browser...
+2025-12-30 16:47:14 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 16:50:37 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 16:50:41 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 16:50:41 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 16:50:41 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 16:50:41 [main] : [INFO] Page loaded in 303 mills
+2025-12-30 16:50:41 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 16:50:43 [main] : [INFO] Verifying Statistics Section...
+2025-12-30 16:50:43 [main] : [INFO] Verifying social section title...
+2025-12-30 16:50:44 [main] : [INFO] Stats title text: Coin Update in Zahlen
+2025-12-30 16:50:44 [main] : [INFO] Total stats cards found: 3
+2025-12-30 16:50:44 [main] : [INFO] Card 1 → Number: + 250 | Text: Bewertungen
+2025-12-30 16:50:44 [main] : [INFO] Card 2 → Number: + 120 | Text: Kryptowährungen
+2025-12-30 16:50:44 [main] : [INFO] Card 3 → Number: + 1 M | Text: Benutzer weltweit
+2025-12-30 16:50:44 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 16:50:44 [main] : [INFO] 
+2025-12-30 16:50:44 [main] : [INFO] Shutting down browser...
+2025-12-30 16:50:44 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 17:56:29 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 17:56:36 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 17:56:36 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 17:56:36 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 17:56:37 [main] : [INFO] Page loaded in 220 mills
+2025-12-30 17:56:37 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 17:56:39 [main] : [INFO] Verifying social section title...
+2025-12-30 17:56:39 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 17:56:39 [main] : [INFO] Verifying social cards...
+2025-12-30 17:56:39 [main] : [INFO] Total social cards found: 3
+2025-12-30 17:56:39 [main] : [INFO] --------------------------------------------------
+2025-12-30 17:56:39 [main] : [INFO] Card 1
+2025-12-30 17:56:40 [main] : [INFO] Link Text/Title: Folgen Sie uns auf LinkedIn
+2025-12-30 17:56:40 [main] : [INFO] Clickable: true
+2025-12-30 17:56:40 [main] : [INFO] Redirect URL: https://www.linkedin.com/company/coin-update/
+2025-12-30 17:56:40 [main] : [INFO] --------------------------------------------------
+2025-12-30 17:56:40 [main] : [INFO] Card 2
+2025-12-30 17:56:40 [main] : [INFO] Link Text/Title: Folgen Sie uns auf LinkedIn
+2025-12-30 17:56:40 [main] : [INFO] Clickable: true
+2025-12-30 17:56:40 [main] : [INFO] Redirect URL: https://www.linkedin.com/company/coin-update/
+2025-12-30 17:56:40 [main] : [INFO] --------------------------------------------------
+2025-12-30 17:56:40 [main] : [INFO] Card 3
+2025-12-30 17:56:40 [main] : [INFO] Link Text/Title: Folgen Sie uns auf LinkedIn
+2025-12-30 17:56:40 [main] : [INFO] Clickable: true
+2025-12-30 17:56:40 [main] : [INFO] Redirect URL: https://www.linkedin.com/company/coin-update/
+2025-12-30 17:56:40 [main] : [INFO] 
+2025-12-30 17:56:40 [main] : [INFO] Shutting down browser...
+2025-12-30 17:56:40 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 17:59:49 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 17:59:56 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 17:59:56 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 17:59:56 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 17:59:56 [main] : [INFO] Page loaded in 212 mills
+2025-12-30 17:59:56 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 17:59:58 [main] : [INFO] Verifying social section title...
+2025-12-30 17:59:59 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 17:59:59 [main] : [INFO] Verifying social cards and their links...
+2025-12-30 17:59:59 [main] : [INFO] Total social cards found: 3
+2025-12-30 17:59:59 [main] : [INFO] --------------------------------------------------
+2025-12-30 17:59:59 [main] : [INFO] Card 1
+2025-12-30 17:59:59 [main] : [INFO] Link Text/Title: Folgen Sie uns auf LinkedIn
+2025-12-30 17:59:59 [main] : [INFO] Clickable: true
+2025-12-30 17:59:59 [main] : [INFO] Redirect URL: https://www.linkedin.com/company/coin-update/
+2025-12-30 17:59:59 [main] : [INFO] --------------------------------------------------
+2025-12-30 17:59:59 [main] : [INFO] Card 2
+2025-12-30 17:59:59 [main] : [INFO] Link Text/Title: Folgen Sie uns auf X.com
+2025-12-30 17:59:59 [main] : [INFO] Clickable: true
+2025-12-30 17:59:59 [main] : [INFO] Redirect URL: https://x.com/kryptogermany
+2025-12-30 17:59:59 [main] : [INFO] --------------------------------------------------
+2025-12-30 17:59:59 [main] : [INFO] Card 3
+2025-12-30 17:59:59 [main] : [INFO] Link Text/Title: Folgen Sie uns auf Youtube
+2025-12-30 17:59:59 [main] : [INFO] Clickable: true
+2025-12-30 17:59:59 [main] : [INFO] Redirect URL: https://youtube.com/@coinupdate
+2025-12-30 17:59:59 [main] : [INFO] 
+2025-12-30 17:59:59 [main] : [INFO] Shutting down browser...
+2025-12-30 17:59:59 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 18:06:50 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 18:06:55 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:06:55 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:06:55 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 18:06:55 [main] : [INFO] Page loaded in 273 mills
+2025-12-30 18:06:55 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 18:06:57 [main] : [INFO] Verifying social section title...
+2025-12-30 18:06:58 [main] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-30 18:06:58 [main] : [INFO] Verifying social cards and their links...
+2025-12-30 18:06:58 [main] : [INFO] Total social cards found: 3
+2025-12-30 18:06:58 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:06:58 [main] : [INFO] Card 1
+2025-12-30 18:06:58 [main] : [INFO] Link Text/Title: Folgen Sie uns auf LinkedIn
+2025-12-30 18:06:58 [main] : [INFO] Clickable: true
+2025-12-30 18:06:58 [main] : [INFO] Redirect URL: https://www.linkedin.com/company/coin-update/
+2025-12-30 18:06:58 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:06:58 [main] : [INFO] Card 2
+2025-12-30 18:06:58 [main] : [INFO] Link Text/Title: Folgen Sie uns auf X.com
+2025-12-30 18:06:58 [main] : [INFO] Clickable: true
+2025-12-30 18:06:58 [main] : [INFO] Redirect URL: https://x.com/kryptogermany
+2025-12-30 18:06:58 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:06:58 [main] : [INFO] Card 3
+2025-12-30 18:06:58 [main] : [INFO] Link Text/Title: Folgen Sie uns auf Youtube
+2025-12-30 18:06:58 [main] : [INFO] Clickable: true
+2025-12-30 18:06:58 [main] : [INFO] Redirect URL: https://youtube.com/@coinupdate
+2025-12-30 18:06:58 [main] : [INFO] 
+2025-12-30 18:06:58 [main] : [INFO] Shutting down browser...
+2025-12-30 18:06:58 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 18:39:55 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 18:40:00 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:40:00 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:40:00 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 18:40:01 [main] : [INFO] Page loaded in 180 mills
+2025-12-30 18:40:01 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 18:40:03 [main] : [INFO] 
+2025-12-30 18:40:03 [main] : [INFO] Shutting down browser...
+2025-12-30 18:40:03 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 18:42:14 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 18:42:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:42:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:42:19 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 18:42:19 [main] : [INFO] Page loaded in 187 mills
+2025-12-30 18:42:19 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 18:42:22 [main] : [INFO] 
+2025-12-30 18:42:22 [main] : [INFO] Shutting down browser...
+2025-12-30 18:42:22 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 18:42:49 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 18:42:54 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:42:54 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:42:54 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 18:42:54 [main] : [INFO] Page loaded in 158 mills
+2025-12-30 18:42:54 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 18:42:56 [main] : [INFO] 
+2025-12-30 18:42:56 [main] : [INFO] Shutting down browser...
+2025-12-30 18:42:56 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 18:44:15 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 18:44:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:44:19 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:44:19 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 18:44:19 [main] : [INFO] Page loaded in 255 mills
+2025-12-30 18:44:19 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 18:44:21 [main] : [INFO] Editorial section title displayed: true
+2025-12-30 18:44:22 [main] : [INFO] Total editorial tabs found: 4
+2025-12-30 18:44:22 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:44:22 [main] : [INFO] Tab 1 → Das Neueste
+2025-12-30 18:44:22 [main] : [INFO] Clickable: true
+2025-12-30 18:44:23 [main] : [INFO] Cards found under 'Das Neueste' tab: 16
+2025-12-30 18:44:23 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:44:23 [main] : [INFO] Tab 2 → Top Themen
+2025-12-30 18:44:23 [main] : [INFO] Clickable: true
+2025-12-30 18:44:25 [main] : [INFO] Cards found under 'Top Themen' tab: 16
+2025-12-30 18:44:25 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:44:25 [main] : [INFO] Tab 3 → Prognosen
+2025-12-30 18:44:25 [main] : [INFO] Clickable: true
+2025-12-30 18:44:26 [main] : [INFO] Cards found under 'Prognosen' tab: 16
+2025-12-30 18:44:26 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:44:26 [main] : [INFO] Tab 4 → Krypto Wissen
+2025-12-30 18:44:26 [main] : [INFO] Clickable: true
+2025-12-30 18:44:28 [main] : [INFO] Cards found under 'Krypto Wissen' tab: 16
+2025-12-30 18:44:28 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 18:44:28 [main] : [INFO] 
+2025-12-30 18:44:28 [main] : [INFO] Shutting down browser...
+2025-12-30 18:44:28 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 18:45:41 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 18:45:44 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:45:44 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:45:45 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 18:45:45 [main] : [INFO] Page loaded in 292 mills
+2025-12-30 18:45:45 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 18:45:47 [main] : [INFO] Editorial section title displayed: Auswahl der Redaktion
+2025-12-30 18:45:47 [main] : [INFO] Total editorial tabs found: 4
+2025-12-30 18:45:47 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:45:47 [main] : [INFO] Tab 1 → Das Neueste
+2025-12-30 18:45:47 [main] : [INFO] Clickable: true
+2025-12-30 18:45:48 [main] : [INFO] Cards found under 'Das Neueste' tab: 16
+2025-12-30 18:45:48 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:45:48 [main] : [INFO] Tab 2 → Top Themen
+2025-12-30 18:45:48 [main] : [INFO] Clickable: true
+2025-12-30 18:45:50 [main] : [INFO] Cards found under 'Top Themen' tab: 16
+2025-12-30 18:45:50 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:45:50 [main] : [INFO] Tab 3 → Prognosen
+2025-12-30 18:45:50 [main] : [INFO] Clickable: true
+2025-12-30 18:45:52 [main] : [INFO] Cards found under 'Prognosen' tab: 16
+2025-12-30 18:45:52 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:45:52 [main] : [INFO] Tab 4 → Krypto Wissen
+2025-12-30 18:45:52 [main] : [INFO] Clickable: true
+2025-12-30 18:45:53 [main] : [INFO] Cards found under 'Krypto Wissen' tab: 16
+2025-12-30 18:45:53 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 18:45:55 [main] : [INFO] 
+2025-12-30 18:45:55 [main] : [INFO] Shutting down browser...
+2025-12-30 18:45:55 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 18:58:58 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 18:59:02 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:59:02 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 18:59:02 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 18:59:03 [main] : [INFO] Page loaded in 263 mills
+2025-12-30 18:59:03 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 18:59:05 [main] : [INFO] Editorial section title displayed: Auswahl der Redaktion
+2025-12-30 18:59:05 [main] : [INFO] Total editorial tabs found: 4
+2025-12-30 18:59:05 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:59:05 [main] : [INFO] Tab 1 → Das Neueste
+2025-12-30 18:59:05 [main] : [INFO] Clickable: true
+2025-12-30 18:59:06 [main] : [INFO] Cards found under 'Das Neueste' tab: 16
+2025-12-30 18:59:06 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:59:06 [main] : [INFO] Tab 2 → Top Themen
+2025-12-30 18:59:06 [main] : [INFO] Clickable: true
+2025-12-30 18:59:08 [main] : [INFO] Cards found under 'Top Themen' tab: 16
+2025-12-30 18:59:08 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:59:08 [main] : [INFO] Tab 3 → Prognosen
+2025-12-30 18:59:08 [main] : [INFO] Clickable: true
+2025-12-30 18:59:09 [main] : [INFO] Cards found under 'Prognosen' tab: 16
+2025-12-30 18:59:09 [main] : [INFO] --------------------------------------------------
+2025-12-30 18:59:09 [main] : [INFO] Tab 4 → Krypto Wissen
+2025-12-30 18:59:09 [main] : [INFO] Clickable: true
+2025-12-30 18:59:11 [main] : [INFO] Cards found under 'Krypto Wissen' tab: 16
+2025-12-30 18:59:11 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 18:59:11 [main] : [INFO] 
+2025-12-30 18:59:11 [main] : [INFO] Shutting down browser...
+2025-12-30 18:59:11 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-30 19:00:24 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-30 19:00:29 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 19:00:29 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-30 19:00:29 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-30 19:00:30 [main] : [INFO] Page loaded in 165 mills
+2025-12-30 19:00:30 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-30 19:00:32 [main] : [INFO] Editorial section title displayed: Auswahl der Redaktion
+2025-12-30 19:00:32 [main] : [INFO] Total editorial tabs found: 4
+2025-12-30 19:00:32 [main] : [INFO] --------------------------------------------------
+2025-12-30 19:00:32 [main] : [INFO] Tab 1 → Das Neueste
+2025-12-30 19:00:32 [main] : [INFO] Clickable: true
+2025-12-30 19:00:33 [main] : [INFO] Cards found under 'Das Neueste' tab: 4
+2025-12-30 19:00:33 [main] : [INFO] --------------------------------------------------
+2025-12-30 19:00:33 [main] : [INFO] Tab 2 → Top Themen
+2025-12-30 19:00:33 [main] : [INFO] Clickable: true
+2025-12-30 19:00:35 [main] : [INFO] Cards found under 'Top Themen' tab: 4
+2025-12-30 19:00:35 [main] : [INFO] --------------------------------------------------
+2025-12-30 19:00:35 [main] : [INFO] Tab 3 → Prognosen
+2025-12-30 19:00:35 [main] : [INFO] Clickable: true
+2025-12-30 19:00:36 [main] : [INFO] Cards found under 'Prognosen' tab: 4
+2025-12-30 19:00:36 [main] : [INFO] --------------------------------------------------
+2025-12-30 19:00:36 [main] : [INFO] Tab 4 → Krypto Wissen
+2025-12-30 19:00:36 [main] : [INFO] Clickable: true
+2025-12-30 19:00:38 [main] : [INFO] Cards found under 'Krypto Wissen' tab: 4
+2025-12-30 19:00:38 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-30 19:00:39 [main] : [INFO] 
+2025-12-30 19:00:39 [main] : [INFO] Shutting down browser...
+2025-12-30 19:00:39 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-31 11:06:07 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-31 11:06:10 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 11:06:10 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 11:06:10 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 11:06:11 [main] : [INFO] Page loaded in 336 mills
+2025-12-31 11:06:11 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 11:06:13 [main] : [INFO] Verifying slider section title...
+2025-12-31 11:06:13 [main] : [INFO] Slider title text: Pressemitteilungen
+2025-12-31 11:06:13 [main] : [INFO] Verifying slider cards...
+2025-12-31 11:06:13 [main] : [INFO] Total slider cards found: 52
+2025-12-31 11:06:13 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-31 11:06:14 [main] : [INFO] 
+2025-12-31 11:06:14 [main] : [INFO] Shutting down browser...
+2025-12-31 11:06:14 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-31 12:40:48 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-31 12:40:51 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:40:51 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:40:51 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:40:51 [main] : [INFO] Page loaded in 144 mills
+2025-12-31 12:40:51 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:40:53 [main] : [INFO] Trust The Experts section displayed: true
+2025-12-31 12:40:53 [main] : [INFO] Sub Text: Vetrauen Sie den Experten
+2025-12-31 12:40:53 [main] : [INFO] Main Text: Ihre verlässliche Quelle rund um Kryptowährungen
+2025-12-31 12:40:53 [main] : [INFO] Description: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-31 12:40:53 [main] : [INFO] Description: Der Kryptomarkt wirkt auf den ersten Blick orientierungslos. Bitcoin und Ethereum kämpfen mit Abflüssen, die Kurse vieler großer Assets treten auf der Stelle. Gleichzeitig taucht...
+2025-12-31 12:40:53 [main] : [INFO] Description: Erhalte Analysen, Trends und Experteneinblicke. Folge uns auf LinkedIn und bleib informiert!
+2025-12-31 12:40:53 [main] : [INFO] Description: Kurz, visuell, aktuell – Markttrends und Insights direkt auf X.com!
+2025-12-31 12:40:53 [main] : [INFO] Description: Marktanalysen, Interviews & News. Abonniere unseren YouTube-Kanal!
+2025-12-31 12:40:53 [main] : [INFO] Description: +
+250
+2025-12-31 12:40:53 [main] : [INFO] Description: Bewertungen
+2025-12-31 12:40:53 [main] : [INFO] Description: +
+120
+2025-12-31 12:40:53 [main] : [INFO] Description: Kryptowährungen
+2025-12-31 12:40:53 [main] : [INFO] Description: +
+1
+M
+2025-12-31 12:40:53 [main] : [INFO] Description: Benutzer weltweit
+2025-12-31 12:40:53 [main] : [INFO] Description: CoinUpdate berichtet über Bitcoin, Ethereum und Altcoins mit Fokus auf Marktbewegungen, Regulierung und technologische Entwicklungen. Die Inhalte basieren auf Recherche, öffentlich zugänglichen Daten und redaktioneller Einordnung.
+2025-12-31 12:40:53 [main] : [INFO] Description: +1M
+2025-12-31 12:40:53 [main] : [INFO] Description: Leser monatlich
+2025-12-31 12:40:53 [main] : [INFO] Description: +10
+2025-12-31 12:40:53 [main] : [INFO] Description: Blockchain- und Finanzexperten
+2025-12-31 12:40:53 [main] : [INFO] Description: 24/7
+2025-12-31 12:40:53 [main] : [INFO] Description: Nachrichten und Analysen
+2025-12-31 12:40:53 [main] : [INFO] Description: 7
+2025-12-31 12:40:53 [main] : [INFO] Description: Jahre auf dem Markt
+2025-12-31 12:40:54 [main] : [INFO] Link Text: Mehr lesen
+2025-12-31 12:40:54 [main] : [INFO] Clickable: true
+2025-12-31 12:40:54 [main] : [INFO] Redirect URL: https://dev.coin-update.de/ueber-uns/
+2025-12-31 12:40:54 [main] : [INFO] Total stat cards found: 4
+2025-12-31 12:40:54 [main] : [INFO] Card 1 → Number: +1M | Text: Leser monatlich
+2025-12-31 12:40:54 [main] : [INFO] Card 2 → Number: +10 | Text: Blockchain- und Finanzexperten
+2025-12-31 12:40:54 [main] : [INFO] Card 3 → Number: 24/7 | Text: Nachrichten und Analysen
+2025-12-31 12:40:54 [main] : [INFO] Card 4 → Number: 7 | Text: Jahre auf dem Markt
+2025-12-31 12:40:54 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-31 12:40:54 [main] : [INFO] 
+2025-12-31 12:40:54 [main] : [INFO] Shutting down browser...
+2025-12-31 12:40:54 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-31 12:41:12 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-31 12:41:14 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:41:14 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:41:14 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:41:14 [main] : [INFO] Page loaded in 194 mills
+2025-12-31 12:41:14 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:41:16 [main] : [INFO] Trust The Experts section displayed: true
+2025-12-31 12:41:16 [main] : [INFO] Sub Text: Vetrauen Sie den Experten
+2025-12-31 12:41:16 [main] : [INFO] Main Text: Ihre verlässliche Quelle rund um Kryptowährungen
+2025-12-31 12:41:16 [main] : [INFO] Description: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-31 12:41:17 [main] : [INFO] Description: Der Kryptomarkt wirkt auf den ersten Blick orientierungslos. Bitcoin und Ethereum kämpfen mit Abflüssen, die Kurse vieler großer Assets treten auf der Stelle. Gleichzeitig taucht...
+2025-12-31 12:41:17 [main] : [INFO] Description: Erhalte Analysen, Trends und Experteneinblicke. Folge uns auf LinkedIn und bleib informiert!
+2025-12-31 12:41:17 [main] : [INFO] Description: Kurz, visuell, aktuell – Markttrends und Insights direkt auf X.com!
+2025-12-31 12:41:17 [main] : [INFO] Description: Marktanalysen, Interviews & News. Abonniere unseren YouTube-Kanal!
+2025-12-31 12:41:17 [main] : [INFO] Description: +
+250
+2025-12-31 12:41:17 [main] : [INFO] Description: Bewertungen
+2025-12-31 12:41:17 [main] : [INFO] Description: +
+120
+2025-12-31 12:41:17 [main] : [INFO] Description: Kryptowährungen
+2025-12-31 12:41:17 [main] : [INFO] Description: +
+1
+M
+2025-12-31 12:41:17 [main] : [INFO] Description: Benutzer weltweit
+2025-12-31 12:41:17 [main] : [INFO] Description: CoinUpdate berichtet über Bitcoin, Ethereum und Altcoins mit Fokus auf Marktbewegungen, Regulierung und technologische Entwicklungen. Die Inhalte basieren auf Recherche, öffentlich zugänglichen Daten und redaktioneller Einordnung.
+2025-12-31 12:41:17 [main] : [INFO] Description: +1M
+2025-12-31 12:41:17 [main] : [INFO] Description: Leser monatlich
+2025-12-31 12:41:17 [main] : [INFO] Description: +10
+2025-12-31 12:41:17 [main] : [INFO] Description: Blockchain- und Finanzexperten
+2025-12-31 12:41:17 [main] : [INFO] Description: 24/7
+2025-12-31 12:41:17 [main] : [INFO] Description: Nachrichten und Analysen
+2025-12-31 12:41:17 [main] : [INFO] Description: 7
+2025-12-31 12:41:17 [main] : [INFO] Description: Jahre auf dem Markt
+2025-12-31 12:41:17 [main] : [INFO] Link Text: Mehr lesen
+2025-12-31 12:41:17 [main] : [INFO] Clickable: true
+2025-12-31 12:41:17 [main] : [INFO] Redirect URL: https://dev.coin-update.de/ueber-uns/
+2025-12-31 12:41:17 [main] : [INFO] Total stat cards found: 4
+2025-12-31 12:41:17 [main] : [INFO] Card 1 → Number: +1M | Text: Leser monatlich
+2025-12-31 12:41:17 [main] : [INFO] Card 2 → Number: +10 | Text: Blockchain- und Finanzexperten
+2025-12-31 12:41:17 [main] : [INFO] Card 3 → Number: 24/7 | Text: Nachrichten und Analysen
+2025-12-31 12:41:17 [main] : [INFO] Card 4 → Number: 7 | Text: Jahre auf dem Markt
+2025-12-31 12:41:17 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-31 12:41:17 [main] : [INFO] 
+2025-12-31 12:41:17 [main] : [INFO] Shutting down browser...
+2025-12-31 12:41:17 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-31 12:51:57 [main] : [INFO] Browser 'Chrome' is ready
+2025-12-31 12:52:00 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:52:00 [main] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:52:00 [main] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:52:00 [main] : [INFO] Page loaded in 193 mills
+2025-12-31 12:52:00 [main] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:52:02 [main] : [INFO] Trust The Experts section displayed: true
+2025-12-31 12:52:02 [main] : [INFO] Sub Text: Vetrauen Sie den Experten
+2025-12-31 12:52:02 [main] : [INFO] Main Text: Ihre verlässliche Quelle rund um Kryptowährungen
+2025-12-31 12:52:02 [main] : [INFO] Description: CoinUpdate berichtet über Bitcoin, Ethereum und Altcoins mit Fokus auf Marktbewegungen, Regulierung und technologische Entwicklungen. Die Inhalte basieren auf Recherche, öffentlich zugänglichen Daten und redaktioneller Einordnung.
+2025-12-31 12:52:02 [main] : [INFO] Link Text: Mehr lesen
+2025-12-31 12:52:02 [main] : [INFO] Clickable: true
+2025-12-31 12:52:02 [main] : [INFO] Redirect URL: https://dev.coin-update.de/ueber-uns/
+2025-12-31 12:52:02 [main] : [INFO] Total stat cards found: 4
+2025-12-31 12:52:02 [main] : [INFO] Card 1 → Number: +1M | Text: Leser monatlich
+2025-12-31 12:52:02 [main] : [INFO] Card 2 → Number: +10 | Text: Blockchain- und Finanzexperten
+2025-12-31 12:52:02 [main] : [INFO] Card 3 → Number: 24/7 | Text: Nachrichten und Analysen
+2025-12-31 12:52:03 [main] : [INFO] Card 4 → Number: 7 | Text: Jahre auf dem Markt
+2025-12-31 12:52:03 [main] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-31 12:52:03 [main] : [INFO] 
+2025-12-31 12:52:03 [main] : [INFO] Shutting down browser...
+2025-12-31 12:52:03 [main] : [INFO] Browser is closed. All instances are removed
+2025-12-31 12:55:30 [TestNG-tests-1] : [INFO] Browser 'Chrome' is ready
+2025-12-31 12:55:33 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:33 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:33 [TestNG-tests-1] : [INFO] ========== STARTING HOMEPAGE CONTENT TEST ==========
+2025-12-31 12:55:33 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:55:33 [TestNG-tests-1] : [INFO] Page loaded in 154 mills
+2025-12-31 12:55:33 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:55:36 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:36 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:36 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:55:36 [TestNG-tests-1] : [INFO] Page loaded in 154 mills
+2025-12-31 12:55:36 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:55:36 [TestNG-tests-1] : [INFO] Header Text One displayed: Immer einen Schritt voraus
+2025-12-31 12:55:37 [TestNG-tests-1] : [INFO] Header Text Two displayed: Krypto-News & Vergleiche 2025
+2025-12-31 12:55:37 [TestNG-tests-1] : [INFO] Header Text Three displayed: Aktuelle Meldungen, fundierte Ratgeber und objektive Vergleiche zu Börsen, Wallets & Coins – transparent, datenbasiert, unabhängig.
+2025-12-31 12:55:38 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:38 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:38 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Page loaded in 101 mills
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Total widgets found: 4
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Total widget images found: 4
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Total widget texts found: 4
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Widget index: 0
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Displayed: true
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Widget index: 1
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Displayed: true
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Widget index: 2
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Displayed: true
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Widget index: 3
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Displayed: true
+2025-12-31 12:55:39 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:40 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:40 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:40 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:55:40 [TestNG-tests-1] : [INFO] Page loaded in 118 mills
+2025-12-31 12:55:40 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:55:41 [TestNG-tests-1] : [INFO] Featured media text displayed: Vorgestellt in deutschen Top-Medien und Finanz-Portalen.
+2025-12-31 12:55:42 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:42 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:42 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Page loaded in 123 mills
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Total featured images found: 3
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Image index: 0
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Displayed: true
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Image index: 1
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Displayed: true
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Image index: 2
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Displayed: true
+2025-12-31 12:55:43 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:45 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:45 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:45 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:55:45 [TestNG-tests-1] : [INFO] Page loaded in 100 mills
+2025-12-31 12:55:45 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Verifying social section title...
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Social title text: Folgen Sie uns auf Social Media
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Verifying social cards and their links...
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Total social cards found: 3
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] --------------------------------------------------
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Card 1
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Link Text/Title: Folgen Sie uns auf LinkedIn
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Redirect URL: https://www.linkedin.com/company/coin-update/
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] --------------------------------------------------
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Card 2
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Link Text/Title: Folgen Sie uns auf X.com
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Redirect URL: https://x.com/kryptogermany
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] --------------------------------------------------
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Card 3
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Link Text/Title: Folgen Sie uns auf Youtube
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:47 [TestNG-tests-1] : [INFO] Redirect URL: https://youtube.com/@coinupdate
+2025-12-31 12:55:49 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:49 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:49 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:55:49 [TestNG-tests-1] : [INFO] Page loaded in 110 mills
+2025-12-31 12:55:49 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:55:51 [TestNG-tests-1] : [INFO] Verifying Statistics Section...
+2025-12-31 12:55:51 [TestNG-tests-1] : [INFO] Verifying Stats section title...
+2025-12-31 12:55:51 [TestNG-tests-1] : [INFO] Stats title text: Coin Update in Zahlen
+2025-12-31 12:55:51 [TestNG-tests-1] : [INFO] Total stats cards found: 3
+2025-12-31 12:55:51 [TestNG-tests-1] : [INFO] Card 1 → Number: + 250 | Text: Bewertungen
+2025-12-31 12:55:51 [TestNG-tests-1] : [INFO] Card 2 → Number: + 120 | Text: Kryptowährungen
+2025-12-31 12:55:51 [TestNG-tests-1] : [INFO] Card 3 → Number: + 1 M | Text: Benutzer weltweit
+2025-12-31 12:55:53 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:53 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:55:53 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:55:53 [TestNG-tests-1] : [INFO] Page loaded in 102 mills
+2025-12-31 12:55:53 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:55:55 [TestNG-tests-1] : [INFO] Editorial section title displayed: Auswahl der Redaktion
+2025-12-31 12:55:55 [TestNG-tests-1] : [INFO] Total editorial tabs found: 4
+2025-12-31 12:55:55 [TestNG-tests-1] : [INFO] --------------------------------------------------
+2025-12-31 12:55:55 [TestNG-tests-1] : [INFO] Tab 1 → Das Neueste
+2025-12-31 12:55:55 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:57 [TestNG-tests-1] : [INFO] Cards found under 'Das Neueste' tab: 4
+2025-12-31 12:55:57 [TestNG-tests-1] : [INFO] --------------------------------------------------
+2025-12-31 12:55:57 [TestNG-tests-1] : [INFO] Tab 2 → Top Themen
+2025-12-31 12:55:57 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:55:58 [TestNG-tests-1] : [INFO] Cards found under 'Top Themen' tab: 4
+2025-12-31 12:55:58 [TestNG-tests-1] : [INFO] --------------------------------------------------
+2025-12-31 12:55:58 [TestNG-tests-1] : [INFO] Tab 3 → Prognosen
+2025-12-31 12:55:58 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:56:00 [TestNG-tests-1] : [INFO] Cards found under 'Prognosen' tab: 4
+2025-12-31 12:56:00 [TestNG-tests-1] : [INFO] --------------------------------------------------
+2025-12-31 12:56:00 [TestNG-tests-1] : [INFO] Tab 4 → Krypto Wissen
+2025-12-31 12:56:00 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:56:01 [TestNG-tests-1] : [INFO] Cards found under 'Krypto Wissen' tab: 4
+2025-12-31 12:56:03 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:56:03 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:56:03 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:56:03 [TestNG-tests-1] : [INFO] Page loaded in 79 mills
+2025-12-31 12:56:03 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:56:05 [TestNG-tests-1] : [INFO] Verifying slider section title...
+2025-12-31 12:56:05 [TestNG-tests-1] : [INFO] Slider title text: Pressemitteilungen
+2025-12-31 12:56:05 [TestNG-tests-1] : [INFO] Verifying slider cards...
+2025-12-31 12:56:05 [TestNG-tests-1] : [INFO] Total slider cards found: 52
+2025-12-31 12:56:06 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:56:06 [TestNG-tests-1] : [INFO] Navigating url https://development:development@dev.coin-update.de/...
+2025-12-31 12:56:07 [TestNG-tests-1] : [INFO] Waiting for 'Coin Update | Krypto News und Vergleiche 2025' page to load...
+2025-12-31 12:56:07 [TestNG-tests-1] : [INFO] Page loaded in 79 mills
+2025-12-31 12:56:07 [TestNG-tests-1] : [INFO] Expected element is found. Loaded page is correct
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Trust The Experts section displayed: true
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Sub Text: Vetrauen Sie den Experten
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Main Text: Ihre verlässliche Quelle rund um Kryptowährungen
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Description: CoinUpdate berichtet über Bitcoin, Ethereum und Altcoins mit Fokus auf Marktbewegungen, Regulierung und technologische Entwicklungen. Die Inhalte basieren auf Recherche, öffentlich zugänglichen Daten und redaktioneller Einordnung.
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Link Text: Mehr lesen
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Clickable: true
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Redirect URL: https://dev.coin-update.de/ueber-uns/
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Total stat cards found: 4
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Card 1 → Number: +1M | Text: Leser monatlich
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Card 2 → Number: +10 | Text: Blockchain- und Finanzexperten
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Card 3 → Number: 24/7 | Text: Nachrichten und Analysen
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Card 4 → Number: 7 | Text: Jahre auf dem Markt
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] ========== FINISHING HOMEPAGE CONTENT TEST ==========
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] 
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Shutting down browser...
+2025-12-31 12:56:09 [TestNG-tests-1] : [INFO] Browser is closed. All instances are removed

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="CoinUpdate Suite" thread-count="5" verbose="3" parallel="tests">
+    <test thread-count="8" name="Regress">
+        <classes>
+            <class name="com.CoinUpdate.PageObject.Tests.HomePageTest" />
+<!--            <class name="com.CoinUpdate.PageObject.Tests.HeaderTest" />-->
+<!--            <class name="com.CoinUpdate.PageObject.Tests.FooterTest"/>-->
+<!--            <class name="com.CoinUpdate.PageObject.Tests.Page404Test"/>-->
+<!--            <class name="com.CoinUpdate.tests.ContactUSTest" />-->
+<!--            <class name="com.CoinUpdate.PageObject.Tests.AuthorTest" />-->
+<!--            <class name="com.CoinUpdate.PageObject.Tests.SearchTest" />-->
+<!--            <class name="com.CoinUpdate.tests.RobotsTest" />-->
+        </classes>
+    </test> <!-- Test -->
+</suite> <!-- Suite -->
